@@ -491,5 +491,22 @@
       "director": ""
     },
     "stream": ""
+  },
+  {
+    "date": "2027-05-05",
+    "time": "20:00",
+    "competition": "Wasserballliga Ost",
+    "home": "SG Neukölln Berlin II",
+    "away": "OSC Potsdam II",
+    "location": "Berlin (Halle noch nicht bestätigt)",
+    "status": "Laut Spielplan der Potsdam Orcas; Halle noch offen",
+    "source": "https://potsdam-orcas.de/osc-potsdam-geht-mit-tabellenfuehrung-in-die-weihnachtspause/",
+    "uid": "d58db06d-5d3a-4ec4-a275-a2c9e49b9b91",
+    "staff": {
+      "main": "",
+      "ptz": "",
+      "director": ""
+    },
+    "stream": ""
   }
 ]
