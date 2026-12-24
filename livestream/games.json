@@ -311,9 +311,9 @@
     "competition": "Bundesliga Herren",
     "home": "Wfr. Spandau 04",
     "away": "SG Neukölln Berlin",
-    "location": "Berlin (Halle im Ligadatensatz nicht angegeben)",
-    "status": "Laut offiziellem Ligaspielplan",
-    "source": "https://content.wasserball-bundesliga.de/storage/content/allSchedules.json",
+    "location": "Schöneberger Schwimmsporthalle, Berlin",
+    "status": "Anwurfzeit und Halle laut Deutscher Wasserball-Liga",
+    "source": "https://www.deutsche-wasserball-liga.de/allgemein/resultate-bundesliga-maenner/",
     "uid": "9a5c4bd3c0a2a5cf7ee152de0c341511d1197ef9",
     "staff": {
       "main": "",
